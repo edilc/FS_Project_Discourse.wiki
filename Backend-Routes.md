@@ -11,6 +11,7 @@ user.
 * `GET /api/chats` - displays chat history
 * `POST /api/chats` - adds to chat history as signed in user
 * `DELETE /api/chats` - removes chat from log
+
 `servers`
 * `GET /api/servers/` - displays server channels and users
 * `GET /api/servers/channel` - displays chat history for server channel
