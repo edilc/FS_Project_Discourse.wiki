@@ -1,8 +1,8 @@
 ## Frontend Routes
 * `/`
-* *  `splash`
+  *  `splash`
 * `/login`
-* * `SessionForm`
+  * `SessionForm`
 * `Signup`
 * * `SessionForm`
 * `myServers`
