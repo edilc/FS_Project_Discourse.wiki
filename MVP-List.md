@@ -1,6 +1,6 @@
 MVP List
 
-Discord is a messaging application which allows users to directly message their friends as well as messaging users through shared servers. Users may create and join as many servers as they would like.
+Discourse is a messaging application which allows users to directly message their friends as well as messaging users through shared servers. Users may create and join as many servers as they would like.
 
 1. Hosting on Heroku (10/04/2022)
 2. New account creation, login, and demo login (10/05/2022)
