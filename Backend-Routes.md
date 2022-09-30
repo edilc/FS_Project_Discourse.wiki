@@ -2,17 +2,17 @@
 ## HTML
 * `GET /` - `StaticPagesController#root`
 ## API Endpoints
-`users`
+### `users`
 * `GET /api/users` - returns user information, mutual servers, and button to friend or unfriend that 
 user.
 * `POST /api/users` - Sign up
 
-`chats`
+### `chats`
 * `GET /api/chats` - displays chat history
 * `POST /api/chats` - adds to chat history as signed in user
 * `DELETE /api/chats` - removes chat from log
 
-`servers`
+### `servers`
 * `GET /api/servers/` - displays server channels and users
 * `GET /api/servers/channel` - displays chat history for server channel
 * `POST /api/servers/channel` - adds to server message history in a specific channel
