@@ -19,13 +19,16 @@
 * `has_many servsersOwned`
 
 ### `servers`
-
+--------------------------------------------------------------
 | column name      |  data type  |  details                  |
+|------------------|-------------|---------------------------|
 | `id`             |    int      | not null, primary key     |
 | `serverName`     |   string    | not null, indexed, unique |
 | `owner`          |   string    | not null                  | 
 | `created_at`     |  datetime   | not null                  |
 | `updated_at`     |  datetime   | not null                  |
+--------------------------------------------------------------
+
 
 * index on `username, unique: true`
 * index on `email, unique: true`
@@ -36,13 +39,17 @@
 
 ### `messages`
 
+--------------------------------------------------------------
 | column name      |  data type  |  details                  |
+|------------------|-------------|---------------------------|
 | `id`             |    int      | not null, primary key     |
 | `body`           |   string    | not null                  |
 | `writer`         |   string    | not null                  |
 | `context`        |   string    | not null                  | 
 | `created_at`     |  datetime   | not null                  |
 | `updated_at`     |  datetime   | not null                  |
+--------------------------------------------------------------
+
 
 * `belongs_to writer`
 * `belongs_to context`
@@ -50,12 +57,15 @@
 
 ### `chats`
 
+--------------------------------------------------------------
 | column name      |  data type  |  details                  |
+|------------------|-------------|---------------------------|
 | `id`             |    int      | not null, primary key     |
 | `chatName`       |   string    | not null                  |
 | `writer`        |   string     | not null                  | 
 | `created_at`     |  datetime   | not null                  |
 | `updated_at`     |  datetime   | not null                  |
+--------------------------------------------------------------
 
 
 * `has_many members`
