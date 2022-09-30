@@ -4,12 +4,12 @@
 * `/login`
   * `SessionForm`
 * `Signup`
-* * `SessionForm`
+  * `SessionForm`
 * `myServers`
-* * `serverIndex`
-* * * `server`
-* * * * `newMessageForm`
+  * `serverIndex`
+    * `server`
+      * `newMessageForm`
 * `myFriends`
-* * `friendsIndex`
-* * * `chat`
-* * * * `newMessageForm`
+  * `friendsIndex`
+    * `chat`
+      * `newMessageForm`
