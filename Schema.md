@@ -1,6 +1,6 @@
 ## Postgres Database Schema
 ### `users`
-______________________________________________________________
+--------------------------------------------------------------
 | column name      |  data type  |  details                  |
 | `id`             |    int      | not null, primary key     |    
 | `username`       |   string    | not null, indexed, unique |
@@ -8,7 +8,7 @@ ______________________________________________________________
 | `password_digest |   string    | not null                  |
 | `created_at`     |  datetime   | not null                  |
 | `updated_at`     |  datetime   | not null                  |
-______________________________________________________________
+--------------------------------------------------------------
 
 * index on `username, unique: true`
 * index on `email, unique: true`
