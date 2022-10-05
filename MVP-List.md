@@ -14,4 +14,5 @@ Discourse is a messaging application which allows users to directly message thei
 5. Searching (10/08/2022)
 * Users can search for other users
 * Users can search for servers
-6. Production README (10/09/2022)
+6. Users can send messages that contain images and formatted code.
+7. Production README (10/09/2022)
