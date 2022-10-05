@@ -37,20 +37,22 @@
         joinedServers: [],
         ownedServers: []
       }
-    servers: {
-      3: {
-        members: [1, 3, 2],
-        owner: [1]
-        },
-      4: {
-        members: [1, 4, 3],
-        owner: [4]
-        }
+    },
+  servers: {
+     3: {
+       members: [1, 3, 2],
+       owner: [1]
+       },
+     4: 
+       members: [1, 4, 3],
+       owner: [4]      
+     }
+   },
+   errors: {
+      login: ["Incorrect username/password combination"]
       },
-      errors: {
-         login: ["Incorrect username/password combination"]
-      },
-      session: { currentUserId: 1 }
+    session: { currentUserId: 1 }
+  }
 }
 
 ```
