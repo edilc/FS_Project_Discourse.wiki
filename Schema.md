@@ -44,7 +44,7 @@
 |------------------|-------------|---------------------------|
 | `id`             |    int      | not null, primary key     |
 | `body`           |   string    | not null                  |
-| `writer`         |   string    | not null                  |
+| `writer`         |   string    | not null, foreign_key     |
 | `context`        |   string    | not null                  | 
 | `created_at`     |  datetime   | not null                  |
 | `updated_at`     |  datetime   | not null                  |
@@ -55,6 +55,7 @@
 * `belongs_to context`
 
 
+
 ### `chats`
 
 --------------------------------------------------------------
@@ -62,12 +63,28 @@
 |------------------|-------------|---------------------------|
 | `id`             |    int      | not null, primary key     |
 | `chatName`       |   string    | not null                  |
-| `writer`        |   string     | not null                  | 
+| `members`        |   string    | not null                  | 
 | `created_at`     |  datetime   | not null                  |
 | `updated_at`     |  datetime   | not null                  |
 --------------------------------------------------------------
 
 
 * `has_many members`
+* `has_many messages`
 
+### `channels`
+
+--------------------------------------------------------------
+| column name      |  data type  |  details                  |
+|------------------|-------------|---------------------------|
+| `id`             |    int      | not null, primary key     |
+| `channel_name`   |   string    | not null                  |
+| `server`         |   string    | not null, foreign_key     | 
+| `created_at`     |  datetime   | not null                  |
+| `updated_at`     |  datetime   | not null                  |
+--------------------------------------------------------------
+
+
+* `belongs_to server`
+* `has_many messages`
 
