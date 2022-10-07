@@ -13,7 +13,11 @@ user.
 * `DELETE /api/chats` - removes chat from log
 
 ### `servers`
-* `GET /api/servers/` - displays server channels and users
-* `GET /api/servers/channel` - displays chat history for server channel
-* `POST /api/servers/channel` - adds to server message history in a specific channel
+* `GET /api/servers/` - displays all joined servers
+* `GET /api/servers/:serverId` - displays all channels within a server
+* `GET /api/servers/:serverId/:channelId` - displays chat history for server channel
+* `POST /api/servers/` - creates a server
+* `POST /api/servers/:serverId/ ` - creates a channel within a specific server
+* `POST /api/servers/:serverId/:channelId` - creates a message within a specific server channel
 * `DELETE /api/servers` - removes user from server if not owner, otherwise deletes the server
+
