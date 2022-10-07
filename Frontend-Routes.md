@@ -6,10 +6,13 @@
 * `Signup`
   * `SessionForm`
 * `myServers`
+  * `newServerForm`
   * `serverIndex`
     * `server`
-      * `newMessageForm`
-* `myFriends`
-  * `friendsIndex`
+      * `newChannelForm`
+      * `channelIndex
+        * `newMessageForm`
+* `friendsIndex`
+  * `newFriendForm`
     * `chat`
       * `newMessageForm`
