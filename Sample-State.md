@@ -41,7 +41,16 @@
     servers: {
       3: {
         members: [1, 3, 2],
-        owner: [1]
+        owner: [1],
+        channels: {
+          1: {
+            messages: {
+              1: {
+                writerId: 1,
+                body: 'hello'
+              }
+            } 
+          }
         },
       4: 
         members: [1, 4, 3],
