@@ -9,7 +9,7 @@ Discourse is a messaging application which allows users to directly message thei
 3. ### Friends and joined servers (10/05/2022) (1/2 day)
 * Users can add and delete friends.
 * Users can add and delete servers.
-  * 4. ### Messaging with friends and posting messages on servers (10/06/2022) (2 days)
+  * ### 4. Messaging with friends and posting messages on servers (10/06/2022) (2 days)
 * Users will be able to send and receive messages in servers and private chats.
 5. ### Searching (10/08/2022) (1 day)
 * Users can search for other users
