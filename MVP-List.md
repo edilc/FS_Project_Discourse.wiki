@@ -9,9 +9,9 @@ Discourse is a messaging application which allows users to directly message thei
 3. ### Servers (10/05/2022) (1/2 day)
 * Users can add and delete friends.
 * Users can add and delete servers.
-  4. ### Channels (10/06/2022) (2 days)
+  * ### 4. Channels (10/06/2022) (2 days)
     * Users will be able to send and receive messages in servers and private chats.
-    5. ### Searching (10/08/2022) (1 day)
+    * ### 5. Searching (10/08/2022) (1 day)
        * Users can search for other users
        * Users can search for servers
 6. ### Direct messaging.
