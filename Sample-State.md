@@ -1,4 +1,4 @@
-```js...
+```js
 {
   entities: {
     users: {
@@ -48,6 +48,10 @@
         owner: [4]      
       }
    },
+  ui: {
+    modal: { logInPage },
+    loader: {}
+  },
    errors: {
       login: ["Incorrect username/password combination"]
       },
