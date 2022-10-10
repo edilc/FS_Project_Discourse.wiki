@@ -10,7 +10,7 @@
   * `serverIndex`
     * `server`
       * `newChannelForm`
-      * `channelIndex
+      * `channelIndex`
         * `newMessageForm`
 * `friendsIndex`
   * `newFriendForm`
